@@ -20,6 +20,7 @@ cat <<EOF > $RSPFILE
 HTTP/1.1 200
 
 
+<h3>Deployed by CI/CD</h3>
 <pre>`cowsay $mod`</pre>
 EOF
 }
